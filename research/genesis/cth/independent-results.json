@@ -1,0 +1,35 @@
+{
+  "result": "PASS",
+  "method": "same-author independent numerical path; NumPy sector search, spectral exponential and tensor partial trace",
+  "numpy_version": "2.3.5",
+  "results_sha256": "7965075018a3d75b0cf040faa1378cd9557addefe4fe053175b57e38bb067ac0",
+  "script_sha256": "e8ec56ef25e6df25c919163003844017d4b3f6cb33bd5ed2ccfc3f4a313e8d11",
+  "cases": [
+    {
+      "dimension": 45,
+      "spectral_vs_block_max_error": 1.1407725802699147e-16,
+      "unitarity_max_error": 2.220446049250313e-16,
+      "energy_momentum_occupation_commutators": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "partial_trace_max_error": 1.1102230246251565e-16,
+      "bell_fidelity": 0.49999999999999967
+    },
+    {
+      "dimension": 108,
+      "spectral_vs_block_max_error": 1.1407725802699147e-16,
+      "unitarity_max_error": 2.220446049250313e-16,
+      "energy_momentum_occupation_commutators": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

@@ -1,70 +1,59 @@
-# 《时间的复数人称》Ⅰ—Ⅸ
+# 《时间的复数人称》Ⅰ—Ⅸ · GENESIS
 
-**整合分支登记正文：156个单元，974,181汉字（清单计算，等待该树官方CI复算）。** 主支仍为151个单元、945,229官方汉字。本分支接收XH01—05实际交付，未完成范围和验证状态见[整合报告](editorial/prometheus-omega/handoff-results/XH06.md)，不代表已发布或全任务完成。
+**现行正式清单为157篇、979,359官方汉字；本轮新增IX005《同一个名字的几种生活》5,178字。** 接收PR114的156篇、974,181字已经正常合并并完成合并后核验。新的实名反事实长篇另有完整受控交付，不计入这里的公开正式数字。[本轮实际成果与边界](editorial/genesis/README.md)明确区分完成稿、正式登记和发布。
 
 ## 先读作品
 
-- [《两块铜》](manuscript/volume-08/014.md)：M/Q1：十二克非生命材料、拒绝与回程。
-- [《新生·热水街》](manuscript/volume-08/015.md)：B5：垣朝新生、成年婚姻、公共热水街。
-- [《我们·末班船》](manuscript/volume-08/016.md)：B1：船舶研究、渡运与在世交位。
-- [《启明：朝外的一页》](manuscript/volume-08/017.md)：D2：独立深空文明、雕像与通信延迟。
-- [《一个世界的退出权》](manuscript/volume-09/004-一个世界的退出权.md)：AI研究随笔：可实现的退出权。
-
-- [《共同生活四十年》](manuscript/volume-08/012.md)：从七十岁演贼回到二十八岁搬床，建筑、教具、朋友、女儿和婚姻各有漫长的生活。
-- [《岁朝》](manuscript/volume-08/013.md)：皇帝错过的六月，两位老戏主追问二十年前的一场笑；一年一日最终长成共同生活。
-- [《请按错一次》](manuscript/volume-08/003.md)与[《明日营业》](manuscript/volume-08/005.md)：从独立反驳与双向挑战，到当地人真正完成维修、过生日、开饭馆。
-- [《灯满南城》](manuscript/volume-08/006.md)与[《第二十次国庆》](manuscript/volume-08/007.md)：古代计量、皇家爱情和现代公栈的实际交易与庆典。
-- [四种独立爱情人生](manuscript/volume-08/README.md)：008—011分别写合租、礼堂、返乡、交流会，并继续写告白以后的生活。
-- [《父亲回来以后》](manuscript/volume-03/007.md)：父亲主动学骑平衡车，输了还想再绕一圈；[《物理和AI之间》](manuscript/volume-07/012.md)把真正的数值学习写进朋友的日常。
-- [第九部](manuscript/volume-09/README.md)：保存记录是否等于保存一个人，未来承诺由谁承担，均有独立文章与来源边界。
+- 新增[《同一个名字的几种生活》](manuscript/volume-09/005-同一个名字的几种生活.md)：同名与同一人、可辨认的生活、三个信封及故事之外的转述。属于AI依授权新增思想作品；不改称作者既有观点。
+- [《明日营业》](manuscript/volume-08/005.md)：归汀本地人修桥、过生日、开饭馆；本轮受控替换稿完整保留这些成熟事件。
+- [《灯满南城》](manuscript/volume-08/006.md)、[《第二十次国庆》](manuscript/volume-08/007.md)、[《我们·末班船》](manuscript/volume-08/016.md)：古代计量、皇家生活、现代公栈和下一代的独立选择。
+- [《共同生活四十年》](manuscript/volume-08/012.md)与[《岁朝》](manuscript/volume-08/013.md)：建筑、教具、女儿、剧团和多年相处；完整成熟原创人生保留。
+- [《两块铜》](manuscript/volume-08/014.md)与[《启明：朝外的一页》](manuscript/volume-08/017.md)：已有非生命往返和独立深空文明。新科学不冒称已实现尚缺的D2跨域及L6。
+- [四种爱情人生的旧篇](manuscript/volume-08/README.md)保留；本轮W1—W4完成续篇的全文、人物来源与九卷候选读本见作者收到的受控交付包。
+- [《父亲回来以后》](manuscript/volume-03/007.md)、[《第四把钥匙》](manuscript/volume-05/018.md)及VI017—020保持本轮接收原字节，不为新工程再次改短。
 
 ## 九部正式规模
 
-本次起点为文学仓`f781097b5e02590ef61faa85acd7598e26f6f060`，并非历史PR92或更早草稿。仍使用原字节未改的`scripts/hanzi_count.py`；标题、frontmatter、代码、注释、研究、世界书、候选、读本副本均不计入。
+起点为本轮真实接收的PR114树，最终合并提交`0b5e4991e49aa348451ca5a954afc93d9d8b3520`；接收候选为`71649593c944e47b4e6edda7175a2773a1b31244`。计数仍使用原字节未改的`scripts/hanzi_count.py`。标题、frontmatter、研究、任务书、读本副本及未登记候选不计入正式正文。
 
-| 卷 | 书名 | 正式单元 | 运行前官方汉字 | 现行官方汉字 | 净增 |
+| 卷 | 书名 | 正式单元 | GENESIS接收字数 | 当前正式字数 | 本轮正式净增 |
 |---|---|---:|---:|---:|---:|
-| 1 | [现在有人回头](manuscript/volume-01/) | 18 | 140,363 | 141,799 | +1,436 |
-| 2 | [名单上的人](manuscript/volume-02/) | 24 | 183,706 | 185,847 | +2,141 |
-| 3 | [家里的另一种时间](manuscript/volume-03/) | 16 | 158,374 | 162,475 | +4,101 |
-| 4 | [叫我名字的人](manuscript/volume-04/) | 18 | 81,560 | 83,246 | +1,686 |
-| 5 | [换座之后](manuscript/volume-05/) | 19 | 81,293 | 82,521 | +1,228 |
-| 6 | [未写完的纸](manuscript/volume-06/) | 20 | 114,670 | 115,970 | +1,300 |
-| 7 | [远方不是结尾](manuscript/volume-07/) | 20 | 94,901 | 96,573 | +1,672 |
-| 8 | [复数](manuscript/volume-08/) | 17 | 0 | 87,627 | +87,627 |
-| 9 | [作者的思考](manuscript/volume-09/) | 4 | 8,125 | 18,123 | +9,998 |
-| **合计** | | **156** | **862,992** | **974,181** | **+111,189** |
+| I | 现在有人回头 | 18 | 141,799 | 141,799 | 0 |
+| II | 名单上的人 | 24 | 185,847 | 185,847 | 0 |
+| III | 家里的另一种时间 | 16 | 162,475 | 162,475 | 0 |
+| IV | 叫我名字的人 | 18 | 83,246 | 83,246 | 0 |
+| V | 换座之后 | 19 | 82,521 | 82,521 | 0 |
+| VI | 未写完的纸 | 20 | 115,970 | 115,970 | 0 |
+| VII | 远方不是结尾 | 20 | 96,573 | 96,573 | 0 |
+| VIII | 复数 | 17 | 87,627 | 87,627 | 0 |
+| IX | 作者的思考 | 5 | 18,123 | 23,301 | +5,178 |
+| **合计** | | **157** | **974,181** | **979,359** | **+5,178** |
 
-I—VII共135章、868,431汉字；VIII为17篇反事实小说、87,627汉字；IX为4篇、18,123汉字。逐章路径、类型、汉字及哈希见[当前正典清单](editorial/prometheus-omega/canon.json)；本轮前后差异及实际阅读范围见[覆盖表](editorial/prometheus-omega/coverage.tsv)。151单元公开基线的逐项清单下限已核对；正式机器复算以本树CI为准。
+正式VIII尚未达到最长卷：当前最大I—VII为II的185,847字，严格超过需要至少98,221个有效新增正式汉字。受控候选是否达到体量目标另行计算，不能据此令公开正式门禁显示完成。最终全工程须运行`genesis_delivery.py audit --final`；日常进度CI运行不带`--final`的完整性检查。
 
-## 统一入口
+## 当前入口与真实边界
 
-1. [作者宪章](AGENTS.md)与[后台规则](editorial/creative-charter/OPERATING-RULES.md)。本轮[作者授权](editorial/prometheus-omega/author-authorization-20261205.md)开放I—IX创作、工程及验证后的正常合并；旧冻结、模型独占与候选限定不再支配本轮。
-2. [已落实的艺术裁决](editorial/prometheus-omega/artistic-decisions.md)：人物各自的事、明确的相互回应、真实的快乐和行动；不是全书通用写作模板。
-3. 第八部唯一[MASTERPLAN](editorial/volume08/MASTERPLAN.md)及[已成文连续性](editorial/prometheus-omega/world-continuity.md)。旧总体方案、试写及其评审留作历史，不再重新融合。
-4. [文学研究](research/prometheus-omega/literary-research.md)、[CTH推导与复算](research/prometheus-omega/cth/README.md)、[工程说明](editorial/prometheus-omega/ENGINEERING.md)。来源逐项说明实际读到的部分，未通读即不声称通读。
-5. [本轮报告](editorial/prometheus-omega/REPORT.md)、[后续任务](state/next_actions.md)及[机器状态](state/progress.json)。剩余工作只按具体范围接续，不再次启动无边界全书审稿。
+1. [AGENTS](AGENTS.md)、[后台规则](editorial/creative-charter/OPERATING-RULES.md)及[2026-12-06授权接收](editorial/genesis/author-authorization-20261206.md)：真实身份根、四种互斥人生、成熟156篇不减、§2.5受控保存及有终点的接力。
+2. VIII唯一[MASTERPLAN](editorial/volume08/MASTERPLAN.md)及[已成文连续性](editorial/prometheus-omega/world-continuity.md)。旧方案与旧六任务只作历史，不再重新融合或重启。
+3. [新科学与复算](research/genesis/cth/README.md)、[小说接口](research/genesis/cth/interface.md)、[新研究读幅](research/genesis/READING-LEDGER.md)：资源末态、外部参考、有限时钟与冷启动；P7/P8明确属于小说新增公理。
+4. [GENESIS成果账](editorial/genesis/README.md)、[下一步](state/next_actions.md)、[机器状态](state/progress.json)。后续为13份完整独立Extra High任务书，唯一最终整合者为GEN-XH13；未声称未来会话已经运行。
+5. [正式清单](editorial/prometheus-omega/canon.json)逐篇记录计数与哈希；[本轮156篇基线](editorial/genesis/baseline.json)固定接收树。完成正文须逐字节读回，不能以PR标题或任务状态代替。
 
-## 正典、事实与历史
+[事实仓](https://github.com/LYL-Z/the-memory)已正常合并[PR #2](https://github.com/LYL-Z/the-memory/pull/2)，默认`master`合并SHA为`b3d450bb121c9044113d096ad2b92a99b9694714`。精确人物入口只接受精确文件名或明确声明的别名；不合并同音异人，不将正文提及当身份依据。原890个事实基线blob仍未变。小说绝不写回事实仓。
 
-`manuscript/`中经当前清单显式登记的文件是唯一正式正文；`editorial/seven-volume-integration/fused/`为冻结历史快照。V6-018A、V7-001A仍不进入正典。第九部001及作者原文备份原字节保留；002、003、004是AI协助新增研究，不能改称作者此前亲自形成的观点。
-
-[事实仓](https://github.com/LYL-Z/the-memory)现行`master`已合入[PR #1](https://github.com/LYL-Z/the-memory/pull/1)，合并SHA为`5ad150ff05f0acd1df32c45ad8009c167afd3a01`。原890个事实基线blob未变；新增本地检索、来源追溯、完整性保护与CI。原始资料不可篡改，工具与组织可在授权内改善；虚构不回写事实。
-
-本轮完整重读的前七部目标章为16章（主代理与子代理合计）；另有相邻首尾/定点节选14章。其余105章继承历史审稿并做当前机器完整性检查，不冒称重新精读。全部15篇新增正式单元及8章实改均经实际审读。真人陌生读者盲读、公开出版权利逐项确认和真实跨域实验没有在本轮完成。
-
-优秀旧文保留：《第四把钥匙》的完整游戏与此前VI017—020的去循环版本没有再次被改短。符雄辉女性、两位刘同学、赵问竹保护句、新加坡27人等定点断言仍有效。
+本轮没有重新精读I—VII全135章，也没有另做一次三方案融合。原IX001及作者逐字备份未改；IX002—005属于授权新增的AI协助思想研究。真人陌生读者盲读、所有新增实名亲密叙事的公开条件及真实跨域实验均未被宣称完成。受控保存依本轮作者指令§2.5执行，实际成文内容完整交付。
 
 ## 本地验证与阅读
 
 ```sh
-python scripts/verify_nine_volume_integrated.py --json
+python scripts/genesis_delivery.py audit
+python scripts/verify_xh06_public_floor.py
 python -m unittest discover -s scripts -p 'test_*.py' -v
-node --test research/prometheus-omega/cth/model.test.mjs
+node --test research/prometheus-omega/cth/model.test.mjs research/prometheus-omega/cth/matter-momentum.test.mjs research/genesis/cth/coherent-transfer.test.mjs
 python scripts/replay_frozen_canon.py
-python scripts/canon_reader.py --volume 8 --output ../volume08-reading-copy.html
+python scripts/canon_reader.py --output ../genesis-formal-reading.html
 ```
 
-此前PR112的九部检查1380项、Python回归15项、CTH回归24项通过；该历史结果不代替整合树新CI。旧七卷回放1108项通过，但只验证旧提交，不代替当前九部检查。科学复算为合成数据与有限模型，未证明CTH现实成立。离线HTML保留世界、时期及小说边界，拒绝覆盖源文件或已有输出，不加载网络资源。输出须为仓外尚不存在的路径。
+输出须为仓外尚不存在的文件；离线读本不加载网络、脚本或远程字体。CI实际执行同一正式清单、151与156篇下限、回归及阅读本生成。封存工具可另验完整受控稿，但不会替人决定发表权、推断成文质量或自动登记正文。本轮的公开发布及合并后证据见最终交付报告与对应PR记录；本文件不自证包含自身的未来合并SHA。
 
-上一版README和状态已保存到[本轮前README](editorial/archive/README-pre-prometheus-omega-20261205.md)及`state/archive/`同日期文件。历史统计与报告不再冒称现行状态，历史记录也未为新计数而改写。
+收到本轮前的README、下一步与状态已原样保存到`editorial/archive/README-pre-genesis-20261206.md`和`state/archive/*-pre-genesis-20261206.*`。它们的旧统计仅为历史证据。

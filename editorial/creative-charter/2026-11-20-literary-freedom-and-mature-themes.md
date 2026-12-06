@@ -10,4 +10,4 @@
 旧制度对历史证据的保护继续有效，艺术绝对化限制不再是现行命令。当前文件效力见[跨仓清单](2026-11-20-policy-crosswalk.md)。
 
 
-第八部最新创作方向：[八架构全部采用、科学开篇、皇家三类、无限章节与多小节](../volume08/2026-11-24-open-epic/integration-v2/README.md)。旧艺术限制由此覆盖。
+第八部最新创作方向见[唯一MASTERPLAN](../volume08/MASTERPLAN.md)、[根作者宪章](../../AGENTS.md)与[GENESIS授权接收](../genesis/author-authorization-20261206.md)。旧方案入口仅为历史记录。

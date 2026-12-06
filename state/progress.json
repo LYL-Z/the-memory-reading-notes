@@ -1,15 +1,17 @@
 {
-  "schema_version": "2026-12-05-prometheus-omega-nine-volume",
+  "schema_version": "2026-12-06-genesis-nine-volume",
   "project": "时间的复数人称",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "date_zone": "America/Los_Angeles",
   "canonical_manuscript": "manuscript/",
   "manifest": "editorial/prometheus-omega/canon.json",
   "run_baseline": {
-    "commit": "f781097b5e02590ef61faa85acd7598e26f6f060",
-    "manifest": "editorial/prometheus-omega/baseline.json",
-    "official_hanzi": 862992,
-    "chapters": 136
+    "commit": "0b5e4991e49aa348451ca5a954afc93d9d8b3520",
+    "tree": "7a3a9f03837dd605531d751a1ed3595303fb3a3b",
+    "received_candidate": "71649593c944e47b4e6edda7175a2773a1b31244",
+    "manifest": "editorial/genesis/baseline.json",
+    "official_hanzi": 974181,
+    "chapters": 156
   },
   "current": {
     "volumes": {
@@ -46,247 +48,182 @@
         "official_hanzi": 87627
       },
       "9": {
-        "chapters": 4,
-        "official_hanzi": 18123
+        "chapters": 5,
+        "official_hanzi": 23301
       }
     },
-    "chapters": 156,
-    "official_hanzi": 974181,
+    "chapters": 157,
+    "official_hanzi": 979359,
     "i_vii_official_hanzi": 868431,
     "viii_official_hanzi": 87627,
-    "ix_official_hanzi": 18123
+    "ix_official_hanzi": 23301
   },
-  "net_official_hanzi": 111189,
-  "volumes": [
-    {
-      "volume": 1,
-      "title": "现在有人回头",
-      "chapters": 18,
-      "official_hanzi": 141799,
-      "baseline_hanzi": 140363,
-      "delta": 1436
+  "net_formal_hanzi": 5178,
+  "controlled_complete_prose": {
+    "units": 16,
+    "hanzi": 158392,
+    "viii_hanzi": 153214,
+    "ix_hanzi": 5178,
+    "replacement_units": 7,
+    "replacement_old_hanzi": 31506,
+    "replacement_new_hanzi": 57338,
+    "replacement_delta": 25832,
+    "new_viii_units": 8,
+    "new_viii_hanzi": 95876,
+    "note": "Complete prose includes replacements; do not report all as net new."
+  },
+  "controlled_candidate": {
+    "volumes": {
+      "1": {
+        "chapters": 18,
+        "official_hanzi": 141799
+      },
+      "2": {
+        "chapters": 24,
+        "official_hanzi": 185847
+      },
+      "3": {
+        "chapters": 16,
+        "official_hanzi": 162475
+      },
+      "4": {
+        "chapters": 18,
+        "official_hanzi": 83246
+      },
+      "5": {
+        "chapters": 19,
+        "official_hanzi": 82521
+      },
+      "6": {
+        "chapters": 20,
+        "official_hanzi": 115970
+      },
+      "7": {
+        "chapters": 20,
+        "official_hanzi": 96573
+      },
+      "8": {
+        "chapters": 25,
+        "official_hanzi": 209335
+      },
+      "9": {
+        "chapters": 5,
+        "official_hanzi": 23301
+      }
     },
-    {
-      "volume": 2,
-      "title": "名单上的人",
-      "chapters": 24,
-      "official_hanzi": 184950,
-      "baseline_hanzi": 183706,
-      "delta": 1244
-    },
-    {
-      "volume": 3,
-      "title": "家里的另一种时间",
-      "chapters": 16,
-      "official_hanzi": 161573,
-      "baseline_hanzi": 158374,
-      "delta": 3199
-    },
-    {
-      "volume": 4,
-      "title": "叫我名字的人",
-      "chapters": 18,
-      "official_hanzi": 82721,
-      "baseline_hanzi": 81560,
-      "delta": 1161
-    },
-    {
-      "volume": 5,
-      "title": "换座之后",
-      "chapters": 19,
-      "official_hanzi": 82521,
-      "baseline_hanzi": 81293,
-      "delta": 1228
-    },
-    {
-      "volume": 6,
-      "title": "未写完的纸",
-      "chapters": 20,
-      "official_hanzi": 114806,
-      "baseline_hanzi": 114670,
-      "delta": 136
-    },
-    {
-      "volume": 7,
-      "title": "远方不是结尾",
-      "chapters": 20,
-      "official_hanzi": 96573,
-      "baseline_hanzi": 94901,
-      "delta": 1672
-    },
-    {
-      "volume": 8,
-      "title": "复数",
-      "chapters": 13,
-      "official_hanzi": 66450,
-      "baseline_hanzi": 0,
-      "delta": 66450
-    },
-    {
-      "volume": 9,
-      "title": "作者的思考",
-      "chapters": 3,
-      "official_hanzi": 13836,
-      "baseline_hanzi": 8125,
-      "delta": 5711
-    }
+    "chapters": 165,
+    "official_hanzi": 1101067,
+    "i_vii_official_hanzi": 868431,
+    "viii_official_hanzi": 209335,
+    "ix_official_hanzi": 23301
+  },
+  "net_candidate_hanzi_since_reception": 126886,
+  "candidate_is_public_canon": false,
+  "final_longest_requirement": {
+    "satisfied": false,
+    "status": "NOT_READY",
+    "volume_8": 87627,
+    "largest_volume_1_to_7": 185847,
+    "minimum_additional_hanzi_to_be_longest": 98221,
+    "additional_hanzi_to_250000": 162373,
+    "additional_hanzi_to_350000": 262373
+  },
+  "controlled_candidate_longest_only": {
+    "satisfied": true,
+    "status": "SATISFIED",
+    "volume_8": 209335,
+    "largest_volume_1_to_7": 185847,
+    "minimum_additional_hanzi_to_be_longest": 0,
+    "additional_hanzi_to_250000": 40665,
+    "additional_hanzi_to_350000": 140665
+  },
+  "changed_formal_manuscripts": [
+    "manuscript/volume-09/005-同一个名字的几种生活.md"
   ],
-  "revised_existing": [
-    "manuscript/volume-01/017.md",
-    "manuscript/volume-02/012.md",
-    "manuscript/volume-03/007.md",
-    "manuscript/volume-03/014.md",
-    "manuscript/volume-04/005.md",
-    "manuscript/volume-05/009.md",
-    "manuscript/volume-06/011.md",
-    "manuscript/volume-07/012.md",
-    "manuscript/volume-02/014.md",
-    "manuscript/volume-03/009.md",
-    "manuscript/volume-04/014.md",
-    "manuscript/volume-06/005.md",
-    "manuscript/volume-06/006.md",
-    "manuscript/volume-06/007.md"
-  ],
-  "added_formal": [
-    "manuscript/volume-08/001.md",
-    "manuscript/volume-08/002.md",
-    "manuscript/volume-08/003.md",
-    "manuscript/volume-08/004.md",
-    "manuscript/volume-08/005.md",
-    "manuscript/volume-08/006.md",
-    "manuscript/volume-08/007.md",
-    "manuscript/volume-08/008.md",
-    "manuscript/volume-08/009.md",
-    "manuscript/volume-08/010.md",
-    "manuscript/volume-08/011.md",
-    "manuscript/volume-08/012.md",
-    "manuscript/volume-08/013.md",
-    "manuscript/volume-09/002-保存以后谁还在.md",
-    "manuscript/volume-09/003-谁能替未来签字.md",
-    "manuscript/volume-08/014.md",
-    "manuscript/volume-08/015.md",
-    "manuscript/volume-08/016.md",
-    "manuscript/volume-08/017.md",
-    "manuscript/volume-09/004-一个世界的退出权.md"
-  ],
+  "unchanged_formal_I_VIII": true,
   "source_repository": {
     "repository": "LYL-Z/the-memory",
     "branch": "master",
-    "merge_sha": "5ad150ff05f0acd1df32c45ad8009c167afd3a01",
-    "pr": 1,
-    "immutable_original_baseline": "ef33c98d63b88283e840f5414db154eb9118c4e4",
+    "merge_sha": "b3d450bb121c9044113d096ad2b92a99b9694714",
+    "pr": 2,
     "original_blobs_verified": 890,
     "original_fact_changes": 0,
-    "authorized_separate_tooling": true
+    "tests": 13,
+    "pr_ci": {
+      "id": 47665032472,
+      "conclusion": "success"
+    },
+    "postmerge_ci": {
+      "id": 47665147480,
+      "conclusion": "success"
+    },
+    "immutable_original_baseline": "ef33c98d63b88283e840f5414db154eb9118c4e4"
   },
   "verification": {
-    "current_checks": null,
-    "current_failures": null,
-    "python_regressions": 15,
-    "cth_node_regressions": 24,
-    "fact_tool_regressions": 9,
+    "current_tree_local": "PASS",
+    "current_integrity_checks": 1429,
+    "current_failures": 0,
+    "python_regressions": 26,
+    "cth_node_regressions": 49,
     "historical_seven_replay_checks": 1108,
     "historical_replay_checks_current_prose": false,
-    "IX001_and_verbatim_unchanged": true,
-    "counter_unchanged": true,
-    "historical_pre_integration": true,
-    "current_tree_status": "NOT_RUN"
+    "public_151_floor": "PASS",
+    "received_156_floor": "PASS",
+    "formal_reader_export": "PASS: 157 units / 979359 Han",
+    "formal_final_gate": "NOT_READY: VIII 87627 <= II 185847",
+    "all_checks_are_not_literary_quality_certificates": true,
+    "evidence": "editorial/genesis/local-verification.json"
   },
   "reading": {
-    "coverage": "editorial/prometheus-omega/coverage.tsv",
-    "fresh_full_I_VII_by_agent_or_root": 16,
-    "partial_I_VII": 14,
-    "inherited_only_I_VII": 105,
-    "new_formal_units_read": 15,
-    "human_blind_readers": 0,
-    "all_nine_volumes_fresh_full_read": false
+    "fresh_all_nine_volumes_full_read": false,
+    "fresh_I_VII_full_review": false,
+    "completed_genesis_units_reviewed": 16,
+    "scope": "Self-read and independent inherited-Pro-agent reading are distinguished in controlled source notes; no human blind reader claimed."
   },
   "world_authority": "editorial/volume08/MASTERPLAN.md",
-  "written_world_continuity": "editorial/prometheus-omega/world-continuity.md",
-  "current_science": "research/prometheus-omega/cth/README.md",
+  "current_science": "research/genesis/cth/README.md",
   "cth_real_world_validation": false,
-  "handoff": "editorial/prometheus-omega/handoff/README.md",
+  "handoff": {
+    "manual": "author-controlled delivery: handoff/GENESIS-Extra-High-tasks.md",
+    "tasks": 13,
+    "sole_integrator": "GEN-XH13",
+    "specified_future_extra_high_sessions_started": 0,
+    "third_pro_required": false
+  },
+  "received_publication": {
+    "pr": 114,
+    "head": "1bd97200a19147173702a627922e04f9f536bac9",
+    "tree": "7a3a9f03837dd605531d751a1ed3595303fb3a3b",
+    "merge": "0b5e4991e49aa348451ca5a954afc93d9d8b3520",
+    "pr_ci": {
+      "id": 47661315276,
+      "conclusion": "success"
+    },
+    "postmerge_ci": {
+      "id": 47661671929,
+      "conclusion": "success"
+    }
+  },
   "publication": {
     "target_branch": "main",
-    "pull_request": 112,
-    "pull_request_url": "https://github.com/LYL-Z/the-memory-reading-notes/pull/112",
-    "published_core_commit": "ff50e3783a5f024d502d022e9d87ab9312494254",
-    "published_core_tree": "36bc0c2b818d27ae59bb9aa2db55d9009ef6133f",
-    "remote_evidence": "Resolve this PR and remote main for subsequent CI/merge status; no self-referential HEAD is embedded."
+    "delivery_branch": "genesis/pro-delivery-20261206",
+    "status_at_source_preparation": "PUBLIC_PR_PREPARATION",
+    "remote_evidence": "Final report records the subsequently created PR, exact head/tree, CI, normal merge and postmerge readback. This source file does not fabricate its own future merge SHA."
   },
-  "historical_state": "state/archive/progress-pre-prometheus-omega-20261205.json",
-  "handoff_tasks": 6,
-  "integration": {
-    "status": "PARTIAL_ENROLLED_NOT_RELEASED",
-    "base": "c7dc76b23cc06c4938273f93a515c46879ad7459",
-    "public_floor": "ff50e3783a5f024d502d022e9d87ab9312494254",
-    "branch": "integration/omega-extra-high-final",
-    "mapping": [
-      {
-        "task": "XH02",
-        "old": "work/prometheus-omega/XH02/finished/01-two-pieces-of-copper.md",
-        "path": "manuscript/volume-08/014.md",
-        "desc": "M/Q1：十二克非生命材料、拒绝与回程",
-        "originalBlob": "1f07e508500ea3b54c39cb849efbdcabb3cec734",
-        "blob": "1f07e508500ea3b54c39cb849efbdcabb3cec734",
-        "hanzi": 2840,
-        "title": "两块铜",
-        "originalSha256": "e33719a09b41ba86864a7b232375351c046015d91f7e0a787f1ff379ccae3dbc"
-      },
-      {
-        "task": "XH03",
-        "old": "work/prometheus-omega/XH03/finished/01-B5-rebirth.md",
-        "path": "manuscript/volume-08/015.md",
-        "desc": "B5：垣朝新生、成年婚姻、公共热水街",
-        "originalBlob": "19dc817cf67987ba85e62dc74d221b37f042c925",
-        "blob": "19dc817cf67987ba85e62dc74d221b37f042c925",
-        "hanzi": 6721,
-        "title": "新生·热水街",
-        "originalSha256": "14921c56aabdda5db4164620405c7bff63a40b7ed91137ebf182df8946666ebe"
-      },
-      {
-        "task": "XH03",
-        "old": "work/prometheus-omega/XH03/finished/02-B1-next-generation.md",
-        "path": "manuscript/volume-08/016.md",
-        "desc": "B1：船舶研究、渡运与在世交位",
-        "originalBlob": "8c3ecf1d2b2f820fcfde4822a00e93f700bbb000",
-        "blob": "8c3ecf1d2b2f820fcfde4822a00e93f700bbb000",
-        "hanzi": 7589,
-        "title": "我们·末班船",
-        "originalSha256": "f4e13104d170239acee0ec16857e8945f608ea2f451bfd06ca2cbfff470d6627"
-      },
-      {
-        "task": "XH05",
-        "old": "work/prometheus-omega/XH05/finished/01-qiming-the-empty-page.md",
-        "path": "manuscript/volume-08/017.md",
-        "desc": "D2：独立深空文明、雕像与通信延迟",
-        "originalBlob": "59965adbbb6ffbbb018e1196dc3dd002f5c80ffd",
-        "blob": "62fa82b99ba12b3e1789668040db646bdb6301a8",
-        "hanzi": 4027,
-        "title": "启明：朝外的一页",
-        "originalSha256": "5a3889c2bfedcbaa24a9e99f0f165ff872f68c4fa459e5282674116ad8dfdfe6"
-      },
-      {
-        "task": "XH04",
-        "old": "work/prometheus-omega/XH04/finished/一个世界的退出权.md",
-        "path": "manuscript/volume-09/004-一个世界的退出权.md",
-        "desc": "AI研究随笔：可实现的退出权",
-        "originalBlob": "8956f8d9c12466e215115eff150475a51d636888",
-        "blob": "44dfb79ecdd232048bf385ea2ca73e4c49475862",
-        "hanzi": 4287,
-        "title": "一个世界的退出权",
-        "originalSha256": "1e6f5c4bd50ec595eb0d96a0355d5bef4caf9a6a7259b9e33c8dc52b6392abc1"
-      }
-    ],
-    "missing": [
-      "L5 and B2",
-      "D2 cross-domain",
-      "E1/G1",
-      "D3",
-      "H",
-      "IX001 remaining primary-source claims"
-    ],
-    "verification": "PENDING_CURRENT_TREE_CI",
-    "published_main_unchanged": true
-  }
+  "publication_boundary": "Author directive §2.5: complete controlled save for new real-name intimate prose pending necessary author decisions; IX005 contains no private identifiable story.",
+  "remaining_worlds": [
+    "W2 beyond completed first year",
+    "M/C1 after 2049",
+    "B1 long reign",
+    "B4 family after 013",
+    "B5 after adult 015",
+    "D1 continuation",
+    "D2 contact/L6",
+    "E1",
+    "G1",
+    "D3",
+    "F",
+    "H"
+  ],
+  "historical_state": "state/archive/progress-pre-genesis-20261206.json"
 }
