@@ -36,6 +36,7 @@
 1. [AGENTS](AGENTS.md)、[后台规则](editorial/creative-charter/OPERATING-RULES.md)及[2026-12-06授权接收](editorial/genesis/author-authorization-20261206.md)：真实身份根、四种互斥人生、成熟156篇不减、§2.5受控保存及有终点的接力。
 2. VIII唯一[MASTERPLAN](editorial/volume08/MASTERPLAN.md)及[已成文连续性](editorial/prometheus-omega/world-continuity.md)。旧方案与旧六任务只作历史，不再重新融合或重启。
 3. [新科学与复算](research/genesis/cth/README.md)、[小说接口](research/genesis/cth/interface.md)、[新研究读幅](research/genesis/READING-LEDGER.md)：资源末态、外部参考、有限时钟与冷启动；P7/P8明确属于小说新增公理。
+   [IX001遗留主张补充](research/genesis/ix001/README.md)另追核十二项财务、科学及公开表述问题，作者原稿、逐字备份与旧核查不变。
 4. [GENESIS成果账](editorial/genesis/README.md)、[下一步](state/next_actions.md)、[机器状态](state/progress.json)。后续为13份完整独立Extra High任务书，唯一最终整合者为GEN-XH13；未声称未来会话已经运行。
 5. [正式清单](editorial/prometheus-omega/canon.json)逐篇记录计数与哈希；[本轮156篇基线](editorial/genesis/baseline.json)固定接收树。完成正文须逐字节读回，不能以PR标题或任务状态代替。
 
