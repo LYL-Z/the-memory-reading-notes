@@ -1657,6 +1657,50 @@
       "bytes_lf": 27265
     },
     {
+      "volume": 8,
+      "chapter": "014",
+      "path": "manuscript/volume-08/014.md",
+      "title": "两块铜",
+      "kind": "counterfactual_novel",
+      "official_hanzi": 2840,
+      "sha256": "e33719a09b41ba86864a7b232375351c046015d91f7e0a787f1ff379ccae3dbc",
+      "git_blob_sha1": "1f07e508500ea3b54c39cb849efbdcabb3cec734",
+      "bytes_lf": 9770
+    },
+    {
+      "volume": 8,
+      "chapter": "015",
+      "path": "manuscript/volume-08/015.md",
+      "title": "新生·热水街",
+      "kind": "counterfactual_novel",
+      "official_hanzi": 6721,
+      "sha256": "14921c56aabdda5db4164620405c7bff63a40b7ed91137ebf182df8946666ebe",
+      "git_blob_sha1": "19dc817cf67987ba85e62dc74d221b37f042c925",
+      "bytes_lf": 22923
+    },
+    {
+      "volume": 8,
+      "chapter": "016",
+      "path": "manuscript/volume-08/016.md",
+      "title": "我们·末班船",
+      "kind": "counterfactual_novel",
+      "official_hanzi": 7589,
+      "sha256": "f4e13104d170239acee0ec16857e8945f608ea2f451bfd06ca2cbfff470d6627",
+      "git_blob_sha1": "8c3ecf1d2b2f820fcfde4822a00e93f700bbb000",
+      "bytes_lf": 25991
+    },
+    {
+      "volume": 8,
+      "chapter": "017",
+      "path": "manuscript/volume-08/017.md",
+      "title": "启明：朝外的一页",
+      "kind": "counterfactual_novel",
+      "official_hanzi": 4027,
+      "sha256": "2f6a6dd02aa808e977603de239350f568cdcd6b46cd8ea73512a3fc84aede17a",
+      "git_blob_sha1": "62fa82b99ba12b3e1789668040db646bdb6301a8",
+      "bytes_lf": 13634
+    },
+    {
       "volume": 9,
       "chapter": "001",
       "path": "manuscript/volume-09/001-Anthropic-安全资本与万亿估值的危险游戏.md",
@@ -1688,6 +1732,17 @@
       "sha256": "c1072ccc7b9f9369f4130c92c15a8493a922619c4ceb8c8a82f0aeea27574110",
       "git_blob_sha1": "f38e321f48f280ba13f617c3ee503387592e8b02",
       "bytes_lf": 10447
+    },
+    {
+      "volume": 9,
+      "chapter": "004",
+      "path": "manuscript/volume-09/004-一个世界的退出权.md",
+      "title": "一个世界的退出权",
+      "kind": "assisted_nonfiction",
+      "official_hanzi": 4287,
+      "sha256": "a6f20a1dc3f5f73818f0c20d6cb7e9be1041a616526940b5e0b160ab8dab0e08",
+      "git_blob_sha1": "44dfb79ecdd232048bf385ea2ca73e4c49475862",
+      "bytes_lf": 14406
     }
   ],
   "summary": {
@@ -1721,18 +1776,18 @@
         "official_hanzi": 96573
       },
       "8": {
-        "chapters": 13,
-        "official_hanzi": 66450
+        "chapters": 17,
+        "official_hanzi": 87627
       },
       "9": {
-        "chapters": 3,
-        "official_hanzi": 13836
+        "chapters": 4,
+        "official_hanzi": 18123
       }
     },
-    "chapters": 151,
-    "official_hanzi": 948717,
+    "chapters": 156,
+    "official_hanzi": 974181,
     "i_vii_official_hanzi": 868431,
-    "viii_official_hanzi": 66450,
-    "ix_official_hanzi": 13836
+    "viii_official_hanzi": 87627,
+    "ix_official_hanzi": 18123
   }
 }

@@ -19,15 +19,15 @@
       },
       "2": {
         "chapters": 24,
-        "official_hanzi": 184950
+        "official_hanzi": 185847
       },
       "3": {
         "chapters": 16,
-        "official_hanzi": 161573
+        "official_hanzi": 162475
       },
       "4": {
         "chapters": 18,
-        "official_hanzi": 82721
+        "official_hanzi": 83246
       },
       "5": {
         "chapters": 19,
@@ -35,28 +35,28 @@
       },
       "6": {
         "chapters": 20,
-        "official_hanzi": 114806
+        "official_hanzi": 115970
       },
       "7": {
         "chapters": 20,
         "official_hanzi": 96573
       },
       "8": {
-        "chapters": 13,
-        "official_hanzi": 66450
+        "chapters": 17,
+        "official_hanzi": 87627
       },
       "9": {
-        "chapters": 3,
-        "official_hanzi": 13836
+        "chapters": 4,
+        "official_hanzi": 18123
       }
     },
-    "chapters": 151,
-    "official_hanzi": 945229,
-    "i_vii_official_hanzi": 864943,
-    "viii_official_hanzi": 66450,
-    "ix_official_hanzi": 13836
+    "chapters": 156,
+    "official_hanzi": 974181,
+    "i_vii_official_hanzi": 868431,
+    "viii_official_hanzi": 87627,
+    "ix_official_hanzi": 18123
   },
-  "net_official_hanzi": 82237,
+  "net_official_hanzi": 111189,
   "volumes": [
     {
       "volume": 1,
@@ -139,7 +139,13 @@
     "manuscript/volume-04/005.md",
     "manuscript/volume-05/009.md",
     "manuscript/volume-06/011.md",
-    "manuscript/volume-07/012.md"
+    "manuscript/volume-07/012.md",
+    "manuscript/volume-02/014.md",
+    "manuscript/volume-03/009.md",
+    "manuscript/volume-04/014.md",
+    "manuscript/volume-06/005.md",
+    "manuscript/volume-06/006.md",
+    "manuscript/volume-06/007.md"
   ],
   "added_formal": [
     "manuscript/volume-08/001.md",
@@ -156,7 +162,12 @@
     "manuscript/volume-08/012.md",
     "manuscript/volume-08/013.md",
     "manuscript/volume-09/002-保存以后谁还在.md",
-    "manuscript/volume-09/003-谁能替未来签字.md"
+    "manuscript/volume-09/003-谁能替未来签字.md",
+    "manuscript/volume-08/014.md",
+    "manuscript/volume-08/015.md",
+    "manuscript/volume-08/016.md",
+    "manuscript/volume-08/017.md",
+    "manuscript/volume-09/004-一个世界的退出权.md"
   ],
   "source_repository": {
     "repository": "LYL-Z/the-memory",
@@ -169,15 +180,17 @@
     "authorized_separate_tooling": true
   },
   "verification": {
-    "current_checks": 1380,
-    "current_failures": 0,
+    "current_checks": null,
+    "current_failures": null,
     "python_regressions": 15,
     "cth_node_regressions": 24,
     "fact_tool_regressions": 9,
     "historical_seven_replay_checks": 1108,
     "historical_replay_checks_current_prose": false,
     "IX001_and_verbatim_unchanged": true,
-    "counter_unchanged": true
+    "counter_unchanged": true,
+    "historical_pre_integration": true,
+    "current_tree_status": "NOT_RUN"
   },
   "reading": {
     "coverage": "editorial/prometheus-omega/coverage.tsv",
@@ -202,5 +215,78 @@
     "remote_evidence": "Resolve this PR and remote main for subsequent CI/merge status; no self-referential HEAD is embedded."
   },
   "historical_state": "state/archive/progress-pre-prometheus-omega-20261205.json",
-  "handoff_tasks": 6
+  "handoff_tasks": 6,
+  "integration": {
+    "status": "PARTIAL_ENROLLED_NOT_RELEASED",
+    "base": "c7dc76b23cc06c4938273f93a515c46879ad7459",
+    "public_floor": "ff50e3783a5f024d502d022e9d87ab9312494254",
+    "branch": "integration/omega-extra-high-final",
+    "mapping": [
+      {
+        "task": "XH02",
+        "old": "work/prometheus-omega/XH02/finished/01-two-pieces-of-copper.md",
+        "path": "manuscript/volume-08/014.md",
+        "desc": "M/Q1：十二克非生命材料、拒绝与回程",
+        "originalBlob": "1f07e508500ea3b54c39cb849efbdcabb3cec734",
+        "blob": "1f07e508500ea3b54c39cb849efbdcabb3cec734",
+        "hanzi": 2840,
+        "title": "两块铜",
+        "originalSha256": "e33719a09b41ba86864a7b232375351c046015d91f7e0a787f1ff379ccae3dbc"
+      },
+      {
+        "task": "XH03",
+        "old": "work/prometheus-omega/XH03/finished/01-B5-rebirth.md",
+        "path": "manuscript/volume-08/015.md",
+        "desc": "B5：垣朝新生、成年婚姻、公共热水街",
+        "originalBlob": "19dc817cf67987ba85e62dc74d221b37f042c925",
+        "blob": "19dc817cf67987ba85e62dc74d221b37f042c925",
+        "hanzi": 6721,
+        "title": "新生·热水街",
+        "originalSha256": "14921c56aabdda5db4164620405c7bff63a40b7ed91137ebf182df8946666ebe"
+      },
+      {
+        "task": "XH03",
+        "old": "work/prometheus-omega/XH03/finished/02-B1-next-generation.md",
+        "path": "manuscript/volume-08/016.md",
+        "desc": "B1：船舶研究、渡运与在世交位",
+        "originalBlob": "8c3ecf1d2b2f820fcfde4822a00e93f700bbb000",
+        "blob": "8c3ecf1d2b2f820fcfde4822a00e93f700bbb000",
+        "hanzi": 7589,
+        "title": "我们·末班船",
+        "originalSha256": "f4e13104d170239acee0ec16857e8945f608ea2f451bfd06ca2cbfff470d6627"
+      },
+      {
+        "task": "XH05",
+        "old": "work/prometheus-omega/XH05/finished/01-qiming-the-empty-page.md",
+        "path": "manuscript/volume-08/017.md",
+        "desc": "D2：独立深空文明、雕像与通信延迟",
+        "originalBlob": "59965adbbb6ffbbb018e1196dc3dd002f5c80ffd",
+        "blob": "62fa82b99ba12b3e1789668040db646bdb6301a8",
+        "hanzi": 4027,
+        "title": "启明：朝外的一页",
+        "originalSha256": "5a3889c2bfedcbaa24a9e99f0f165ff872f68c4fa459e5282674116ad8dfdfe6"
+      },
+      {
+        "task": "XH04",
+        "old": "work/prometheus-omega/XH04/finished/一个世界的退出权.md",
+        "path": "manuscript/volume-09/004-一个世界的退出权.md",
+        "desc": "AI研究随笔：可实现的退出权",
+        "originalBlob": "8956f8d9c12466e215115eff150475a51d636888",
+        "blob": "44dfb79ecdd232048bf385ea2ca73e4c49475862",
+        "hanzi": 4287,
+        "title": "一个世界的退出权",
+        "originalSha256": "1e6f5c4bd50ec595eb0d96a0355d5bef4caf9a6a7259b9e33c8dc52b6392abc1"
+      }
+    ],
+    "missing": [
+      "L5 and B2",
+      "D2 cross-domain",
+      "E1/G1",
+      "D3",
+      "H",
+      "IX001 remaining primary-source claims"
+    ],
+    "verification": "PENDING_CURRENT_TREE_CI",
+    "published_main_unchanged": true
+  }
 }

@@ -26,6 +26,17 @@ jobs:
           python-version: "3.12"
       - name: Verify current canon and nondecreasing official counts
         run: python scripts/verify_nine_volume_integrated.py --json
+      - name: Verify public 151-unit floor and verbatim sources
+        run: python scripts/verify_xh06_public_floor.py
+      - name: Check patch whitespace
+        run: git diff --check ff50e3783a5f024d502d022e9d87ab9312494254 HEAD
+      - name: Export complete offline canon reader
+        run: python scripts/canon_reader.py --output "${{ runner.temp }}/xh06-reading.html"
+      - name: Retain offline reading artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: xh06-offline-reader
+          path: "${{ runner.temp }}/xh06-reading.html"
       - name: Run meaningful integrity regressions
         run: python -m unittest discover -s scripts -p 'test_*.py' -v
       - name: Replay historical seven-volume evidence at its own commit
@@ -40,4 +51,4 @@ jobs:
           node-version: "24"
           package-manager-cache: false
       - name: Run CTH model regressions without rewriting recorded results
-        run: node --test research/prometheus-omega/cth/model.test.mjs
+        run: node --test research/prometheus-omega/cth/model.test.mjs research/prometheus-omega/cth/matter-momentum.test.mjs

@@ -30,7 +30,7 @@ manuscript/volume-02/010.md	考过以后	6368	6368	0	RETAINED	INHERITED_HISTORY_
 manuscript/volume-02/011.md	两处地点	6688	6688	0	RETAINED	ADJACENT_HEAD_TAIL_ONLY	volumes01-03-change-ledger.md; volumes04-06-change-ledger.md
 manuscript/volume-02/012.md	打过去的球	7379	8623	1244	REVISED	TARGET_FULL_READ_BY_AGENT_OR_ROOT	volumes01-03-change-ledger.md
 manuscript/volume-02/013.md	再找一遍	8025	8025	0	RETAINED	ADJACENT_HEAD_TAIL_ONLY	volumes01-03-change-ledger.md; volumes04-06-change-ledger.md
-manuscript/volume-02/014.md	母亲那边	9566	9566	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
+manuscript/volume-02/014.md	母亲那边	9566	10463	897	REVISED_XH01	XH01_REPORT_INHERITED_XH06_DIFF_REVIEW_PARTIAL	handoff-results/XH01.md; XH01 PR113; XH06 report
 manuscript/volume-02/015.md	食堂里	6048	6048	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
 manuscript/volume-02/016.md	过年的路	7196	7196	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
 manuscript/volume-02/017.md	垃圾桶	8181	8181	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
@@ -49,7 +49,7 @@ manuscript/volume-03/005.md	好孩子	9811	9811	0	RETAINED	INHERITED_HISTORY_AND
 manuscript/volume-03/006.md	资江边的车	9001	9001	0	RETAINED	TARGET_EXCERPT_ONLY	family-change-ledger.md
 manuscript/volume-03/007.md	父亲回来以后	13271	14754	1483	REVISED	TARGET_FULL_READ_BY_AGENT_OR_ROOT	family-change-ledger.md
 manuscript/volume-03/008.md	春游那天	9541	9541	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
-manuscript/volume-03/009.md	王培森在旁边	9777	9777	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
+manuscript/volume-03/009.md	王培森在旁边	9777	10679	902	REVISED_XH01	XH01_REPORT_INHERITED_XH06_DIFF_REVIEW_PARTIAL	handoff-results/XH01.md; XH01 PR113; XH06 report
 manuscript/volume-03/010.md	大扫除	8890	8890	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
 manuscript/volume-03/011.md	丢了的五块钱	8616	8616	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
 manuscript/volume-03/012.md	被念出来的作文	8797	8797	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
@@ -70,7 +70,7 @@ manuscript/volume-04/010.md	值日簿上的人	2900	2900	0	RETAINED	INHERITED_HI
 manuscript/volume-04/011.md	寝室被扣分	3452	3452	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
 manuscript/volume-04/012.md	她讲故事的语文课	3845	3845	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
 manuscript/volume-04/013.md	有人唱过一首歌	5153	5153	0	RETAINED	TARGET_FULL_READ_BY_AGENT_OR_ROOT	volumes04-06-change-ledger.md
-manuscript/volume-04/014.md	班里别人的故事	3974	3974	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
+manuscript/volume-04/014.md	班里别人的故事	3974	4499	525	REVISED_XH01	XH01_REPORT_INHERITED_XH06_DIFF_REVIEW_PARTIAL	handoff-results/XH01.md; XH01 PR113; XH06 report
 manuscript/volume-04/015.md	月假	4949	4949	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
 manuscript/volume-04/016.md	写信后的普通一天	3717	3717	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
 manuscript/volume-04/017.md	毕业照没有规定谁要难过	3562	3562	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
@@ -98,9 +98,9 @@ manuscript/volume-06/001.md	换了一层楼	6195	6195	0	RETAINED	INHERITED_HISTO
 manuscript/volume-06/002.md	第一张试卷	6004	6004	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
 manuscript/volume-06/003.md	不止一位老师	6009	6009	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
 manuscript/volume-06/004.md	喜欢却并不稳定的一科	6148	6148	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
-manuscript/volume-06/005.md	第一名是哪一回	6953	6953	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
-manuscript/volume-06/006.md	八十三	6532	6532	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
-manuscript/volume-06/007.md	校长信箱	6354	6354	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
+manuscript/volume-06/005.md	第一名是哪一回	6953	7538	585	REVISED_XH01	XH01_REPORT_INHERITED_XH06_DIFF_REVIEW_PARTIAL	handoff-results/XH01.md; XH01 PR113; XH06 report
+manuscript/volume-06/006.md	八十三	6532	6647	115	REVISED_XH01	XH01_REPORT_INHERITED_XH06_DIFF_REVIEW_PARTIAL	handoff-results/XH01.md; XH01 PR113; XH06 report
+manuscript/volume-06/007.md	校长信箱	6354	6818	464	REVISED_XH01	XH01_REPORT_INHERITED_XH06_DIFF_REVIEW_PARTIAL	handoff-results/XH01.md; XH01 PR113; XH06 report
 manuscript/volume-06/008.md	有人笑了	6206	6206	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
 manuscript/volume-06/009.md	有人在门外做饭	6420	6420	0	RETAINED	INHERITED_HISTORY_AND_MACHINE_CHECK_ONLY	f781097 baseline; editorial/seven-volume-integration/135-chapter-selection-ledger.tsv
 manuscript/volume-06/010.md	宋俊豪的卷子	6431	6431	0	RETAINED	ADJACENT_HEAD_TAIL_ONLY	volumes01-03-change-ledger.md; volumes04-06-change-ledger.md
@@ -147,6 +147,11 @@ manuscript/volume-08/010.md	回益阳的车	0	4090	4090	NEW_FORMAL	AUTHOR_AND_RO
 manuscript/volume-08/011.md	交流会的夜晚	0	4454	4454	NEW_FORMAL	AUTHOR_AND_ROOT_FULL_READ	world-continuity.md; artistic-decisions.md
 manuscript/volume-08/012.md	共同生活四十年	0	9966	9966	NEW_FORMAL	AUTHOR_AND_ROOT_FULL_READ	world-continuity.md; artistic-decisions.md
 manuscript/volume-08/013.md	岁朝	0	7979	7979	NEW_FORMAL	AUTHOR_AND_ROOT_FULL_READ	world-continuity.md; artistic-decisions.md
+manuscript/volume-08/014.md	两块铜	0	2840	2840	NEW_FORMAL_ON_INTEGRATION_BRANCH	XH06_FULL_TEXT_READ	handoff-results/XH06.md; 1f07e508500ea3b54c39cb849efbdcabb3cec734
+manuscript/volume-08/015.md	新生·热水街	0	6721	6721	NEW_FORMAL_ON_INTEGRATION_BRANCH	XH06_FULL_TEXT_READ	handoff-results/XH06.md; 19dc817cf67987ba85e62dc74d221b37f042c925
+manuscript/volume-08/016.md	我们·末班船	0	7589	7589	NEW_FORMAL_ON_INTEGRATION_BRANCH	XH06_FULL_TEXT_READ	handoff-results/XH06.md; 8c3ecf1d2b2f820fcfde4822a00e93f700bbb000
+manuscript/volume-08/017.md	启明：朝外的一页	0	4027	4027	NEW_FORMAL_ON_INTEGRATION_BRANCH	XH06_FULL_TEXT_READ	handoff-results/XH06.md; 59965adbbb6ffbbb018e1196dc3dd002f5c80ffd
 manuscript/volume-09/001-Anthropic-安全资本与万亿估值的危险游戏.md	Anthropic-安全资本与万亿估值的危险游戏	8125	8125	0	RETAINED	SOURCE_AGENT_FULL_READ_ORIGINAL_UNCHANGED	research/prometheus-omega/commitments-sources.md
 manuscript/volume-09/002-保存以后谁还在.md	保存以后，谁还在	0	2734	2734	NEW_FORMAL	AUTHOR_AND_ROOT_FULL_READ	research/prometheus-omega/nonfiction-sources.md; commitments-sources.md
 manuscript/volume-09/003-谁能替未来签字.md	谁能替未来签字	0	2977	2977	NEW_FORMAL	AUTHOR_AND_ROOT_FULL_READ	research/prometheus-omega/nonfiction-sources.md; commitments-sources.md
+manuscript/volume-09/004-一个世界的退出权.md	一个世界的退出权	0	4287	4287	NEW_FORMAL_ON_INTEGRATION_BRANCH	XH06_FULL_TEXT_READ	handoff-results/XH06.md; 8956f8d9c12466e215115eff150475a51d636888
