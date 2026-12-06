@@ -1,0 +1,32 @@
+✔ P5 finite ledger is unitary and conserves every energy and number eigenspace (19.235474ms)
+✔ P5 transfer debits the finite battery, blocks unavailable levels and leaves vacuum empty (1.280158ms)
+✔ P5 partial transfer has an explicit outcome distribution without clipping energy deficits (0.59712ms)
+✔ P4 floor horizon is a hard zero; waiting cannot recover a forbidden slot (1.235883ms)
+✔ P4 validates units represented by ranges and integer slots (0.29828ms)
+✔ P4 rates use eta exactly once and unassisted quantum threshold (0.137563ms)
+✔ finite packet accounts for payload, overhead, coding, and impossible links (0.292191ms)
+✔ tiny positive eta retains a representable whole-packet probability (0.117374ms)
+✔ P3 identity, Unicode, insertion, deletion, empty and binary round trips (0.733773ms)
+✔ P3 distance is directed, not a metric (0.287064ms)
+✔ P3 malformed or mismatched frames rejected rather than decoded as evidence (0.850304ms)
+✔ P3 property: deterministic random binary round trips (6.021258ms)
+✔ P1 different local calendars are allowed while operation order increases (0.90892ms)
+✔ P1 include local worldline: communication-only check can miss a causal return (0.359731ms)
+✔ GLS recovers an identifiable noiseless signal with correlated covariance (1.392754ms)
+✔ GLS rejects template indistinguishable from drift instead of declaring discovery (0.559575ms)
+✔ GLS near-confounding increases uncertainty rather than changing truth (0.401703ms)
+✔ GLS rejects arithmetic overflow instead of returning an infinite estimate (0.240374ms)
+✔ AR1 mean includes stationary initialization and finite-size correction (0.237741ms)
+✔ AR1 near minus one retains nonnegative variance and agrees with N=2 identity (0.183651ms)
+✔ finite thermal reservoir satisfies entropy/heat equality but not perfect reset (0.213285ms)
+✔ a correlated classical record can reset one bit while retaining global information (0.153707ms)
+✔ Berry loop phase is locally gauge invariant modulo 2pi and changes sign on reversal (0.714183ms)
+✔ Berry discretization converges quadratically without making cross-domain claims (0.466128ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 195.287763

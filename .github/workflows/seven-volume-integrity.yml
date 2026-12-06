@@ -1,31 +1,18 @@
-name: Seven-volume manuscript integrity
+# Historical V1.3 replay only. Current prose is checked by nine-volume-integrity.yml.
+name: Seven-volume integrity (historical V1.3 replay)
 on:
-  push:
-    branches: [main, "integration/seven-volume-literary-unification-20261120"]
-  pull_request:
-    paths:
-      - "manuscript/**"
-      - "editorial/seven-volume-integration/2026-11-21-chapter-canon.tsv"
-      - "editorial/literary-finalization/**"
-      - "scripts/verify_seven_volume_integrated.py"
-      - "scripts/hanzi_count.py"
-      - ".github/workflows/seven-volume-integrity.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
 jobs:
-  verify:
+  replay:
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Verify seven-volume canon, provenance, official word counts and factual assertions
-        run: python scripts/verify_seven_volume_integrated.py
-      - name: Recompute official hanzi total from the 135 canonical paths
-        shell: bash
-        run: |
-          mapfile -t files < <(find manuscript/volume-0{1..7} -maxdepth 1 -type f -name '[0-9][0-9][0-9].md' | sort)
-          echo "canonical files: ${#files[@]}"
-          test "${#files[@]}" -eq 135
-          python scripts/hanzi_count.py "${files[@]}" | tail -n 1
+      - name: Replay untouched validator on the original Git snapshot
+        run: python scripts/replay_frozen_canon.py
