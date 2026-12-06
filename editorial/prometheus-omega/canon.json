@@ -1743,6 +1743,17 @@
       "sha256": "5144138b5114aee44e34ecedf6a65d9d0c9eb1bf8ed54c2e85fde69c584947fd",
       "git_blob_sha1": "eeb4544b4b57f622d4f7dce4b6de86c3f99f7d3c",
       "bytes_lf": 14405
+    },
+    {
+      "volume": 9,
+      "chapter": "005",
+      "path": "manuscript/volume-09/005-同一个名字的几种生活.md",
+      "title": "同一个名字的几种生活",
+      "kind": "assisted_nonfiction",
+      "official_hanzi": 5178,
+      "sha256": "236c0ac54f2251d8da83afd8b2fd652077bdb72ba8edcc28c1ff82ae54ed8bc3",
+      "git_blob_sha1": "8507b2d76f26fee2f72c913f5a82e1f93ed533b0",
+      "bytes_lf": 17635
     }
   ],
   "summary": {
@@ -1780,14 +1791,14 @@
         "official_hanzi": 87627
       },
       "9": {
-        "chapters": 4,
-        "official_hanzi": 18123
+        "chapters": 5,
+        "official_hanzi": 23301
       }
     },
-    "chapters": 156,
-    "official_hanzi": 974181,
+    "chapters": 157,
+    "official_hanzi": 979359,
     "i_vii_official_hanzi": 868431,
     "viii_official_hanzi": 87627,
-    "ix_official_hanzi": 18123
+    "ix_official_hanzi": 23301
   }
 }

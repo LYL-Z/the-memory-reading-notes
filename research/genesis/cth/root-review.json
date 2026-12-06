@@ -1,0 +1,68 @@
+{
+  "state_dependent": {
+    "density_matrix_real": [
+      [
+        0.4999999999999999,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.4999999999999999
+      ]
+    ],
+    "trace": 0.9999999999999998,
+    "bell_fidelity": 0.49999999999999983
+  },
+  "common_shift": {
+    "density_matrix_real": [
+      [
+        0.4999999999999999,
+        0.0,
+        0.0,
+        0.4999999999999999
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.4999999999999999,
+        0.0,
+        0.0,
+        0.4999999999999999
+      ]
+    ],
+    "trace": 0.9999999999999998,
+    "bell_fidelity": 0.9999999999999997
+  },
+  "robust_window": {
+    "start": 31.313131313131315,
+    "end": 52.45544554455446,
+    "all_16_endpoint_cases_inside": true
+  },
+  "method": "Root reviewer reconstructed reference/output/resource tensor directly, without importing candidate model or its tests; checked all interval endpoint combinations for the stated positive time domain."
+}
