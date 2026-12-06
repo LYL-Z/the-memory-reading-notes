@@ -375,10 +375,10 @@
       "path": "manuscript/volume-02/014.md",
       "title": "母亲那边",
       "kind": "real_life_novel",
-      "official_hanzi": 9566,
-      "sha256": "e683101b0c333e31c3404308cb09a9232d469368e127d1950f3e16efd01d620b",
-      "git_blob_sha1": "585716374fa4ec4b5482c7897188b9bc71e74843",
-      "bytes_lf": 32131
+      "official_hanzi": 10463,
+      "sha256": "c57a260239312bbf4f13bb3579279b775c89eaf18d1182573fdfb747992e41e4",
+      "git_blob_sha1": "87194157e5f61b35bb0ab7ebc47c45fe58c9f9da",
+      "bytes_lf": 35109
     },
     {
       "volume": 2,
@@ -584,10 +584,10 @@
       "path": "manuscript/volume-03/009.md",
       "title": "王培森在旁边",
       "kind": "real_life_novel",
-      "official_hanzi": 9777,
-      "sha256": "4812d4076e2299297f9304d2b3902179d87c1c58a577b9235f3d63148e531810",
-      "git_blob_sha1": "d30bccd8dc34f18d8b7bcfa6fd71092470a623f7",
-      "bytes_lf": 35724
+      "official_hanzi": 10679,
+      "sha256": "a6b27cdbf1191bb657c16de454caf3761936f049bf309f9f2de42c562aebefe1",
+      "git_blob_sha1": "bd815b57e861245c66be65e49884ca4b799217f8",
+      "bytes_lf": 38804
     },
     {
       "volume": 3,
@@ -815,10 +815,10 @@
       "path": "manuscript/volume-04/014.md",
       "title": "班里别人的故事",
       "kind": "real_life_novel",
-      "official_hanzi": 3974,
-      "sha256": "cc1ac4d74bd7a7ecdb4fb08aa4e32b723aadbbc1616dfe32f7ccea0a0f4a9b66",
-      "git_blob_sha1": "7e4e0e739c0da134207768f1a1bf3b89a566f6f2",
-      "bytes_lf": 13437
+      "official_hanzi": 4499,
+      "sha256": "d8334cee7b1d3e7b2fd98ccd7501d9373c57ee32530f4ba4d2a5240f6c887d19",
+      "git_blob_sha1": "00196a68a1e76b34cd4c4583e4322524b09968ff",
+      "bytes_lf": 15208
     },
     {
       "volume": 4,
@@ -1123,10 +1123,10 @@
       "path": "manuscript/volume-06/005.md",
       "title": "第一名是哪一回",
       "kind": "real_life_novel",
-      "official_hanzi": 6953,
-      "sha256": "fba69fe1dc5d15e058863270112900e930bfee4956ec3fad0628bbfddfde763d",
-      "git_blob_sha1": "72c58d25d61361f2443a65aa41a3a2eb134fa7e0",
-      "bytes_lf": 23845
+      "official_hanzi": 7538,
+      "sha256": "09c61dd3de604747c3237407aa5cd79ba21d0d695fab52bf9c3bd9ba78337216",
+      "git_blob_sha1": "4ffedc6b54ca6c0a500653b25ca2e4a600dba7cb",
+      "bytes_lf": 25778
     },
     {
       "volume": 6,
@@ -1134,10 +1134,10 @@
       "path": "manuscript/volume-06/006.md",
       "title": "八十三",
       "kind": "real_life_novel",
-      "official_hanzi": 6532,
-      "sha256": "e6a0480f02f8bfc99edc4c56ded6aff2a5494afb2af11ecf6f50c4666361e070",
-      "git_blob_sha1": "a2d9f8aabf1dd2e16e950958aa836186b02c0c73",
-      "bytes_lf": 22048
+      "official_hanzi": 6647,
+      "sha256": "9603b39c30a02b90fb75a97d7f7859b748b076c01f615d4c702b7ff726168573",
+      "git_blob_sha1": "92ffea36d0a07c8bcf417ee45a093301d274f1e3",
+      "bytes_lf": 22435
     },
     {
       "volume": 6,
@@ -1145,10 +1145,10 @@
       "path": "manuscript/volume-06/007.md",
       "title": "校长信箱",
       "kind": "real_life_novel",
-      "official_hanzi": 6354,
-      "sha256": "25483b9026a2d8e3b62cb9e19e9242353dcc748ca70af0fc12b39b2fd086516e",
-      "git_blob_sha1": "9fbae5bc23f09217510df726339d343efdbb4981",
-      "bytes_lf": 21640
+      "official_hanzi": 6818,
+      "sha256": "d83ef7c46e72a20135f597f85991d5c50f9dff5fdb9498a7d41295e2754e8c6f",
+      "git_blob_sha1": "a67d1a317d9508f39302f7214a67128a0ed0b3f4",
+      "bytes_lf": 23147
     },
     {
       "volume": 6,
@@ -1698,15 +1698,15 @@
       },
       "2": {
         "chapters": 24,
-        "official_hanzi": 184950
+        "official_hanzi": 185847
       },
       "3": {
         "chapters": 16,
-        "official_hanzi": 161573
+        "official_hanzi": 162475
       },
       "4": {
         "chapters": 18,
-        "official_hanzi": 82721
+        "official_hanzi": 83246
       },
       "5": {
         "chapters": 19,
@@ -1714,7 +1714,7 @@
       },
       "6": {
         "chapters": 20,
-        "official_hanzi": 114806
+        "official_hanzi": 115970
       },
       "7": {
         "chapters": 20,
@@ -1730,8 +1730,8 @@
       }
     },
     "chapters": 151,
-    "official_hanzi": 945229,
-    "i_vii_official_hanzi": 864943,
+    "official_hanzi": 948717,
+    "i_vii_official_hanzi": 868431,
     "viii_official_hanzi": 66450,
     "ix_official_hanzi": 13836
   }
