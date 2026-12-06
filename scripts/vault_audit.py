@@ -1,9 +1,14 @@
 # -*- coding: utf-8 -*-
-"""Read-only vault inventory. Writes only under NovelStudio_Grok47."""
+"""Read-only local vault inventory; preserve human close-reading receipts.
+
+Source and output roots must be disjoint. Scans exclude technical directories and
+symlinks, and publish derived artifacts only after a successful scan.
+"""
 
 from __future__ import annotations
 
 import hashlib
+import argparse
 import json
 import os
 import re
@@ -14,9 +19,9 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
-PROCESSOR = "vault-audit-0.1.0"
-VAULT = Path(r"D:\The Memory\The Memory")
-STUDIO = Path(r"D:\The Memory\NovelStudio_Grok47")
+PROCESSOR = "vault-audit-0.2.0"
+STUDIO = Path(__file__).resolve().parents[1]
+VAULT = STUDIO.parent / "the-memory"
 PRIVATE = STUDIO / "private_index"
 EDITORIAL = STUDIO / "editorial"
 
@@ -239,20 +244,42 @@ def init_db(db_path: Path) -> sqlite3.Connection:
 
 def walk_files(root: Path):
     for dirpath, dirnames, filenames in os.walk(root):
-        dirnames[:] = [d for d in dirnames if d not in {".trash"}]
-        for name in filenames:
-            yield Path(dirpath) / name
+        dirnames[:] = sorted(d for d in dirnames if not d.startswith(".")
+                            and d not in TECH_TOPS and d not in {"node_modules", "__pycache__"}
+                            and not (Path(dirpath) / d).is_symlink())
+        for name in sorted(filenames):
+            path = Path(dirpath) / name
+            if not name.startswith(".") and not path.is_symlink():
+                yield path
 
 
-def audit() -> dict:
+def audit(vault: Path | None = None, studio: Path | None = None) -> dict:
     self_test()
-    PRIVATE.mkdir(parents=True, exist_ok=True)
-    EDITORIAL.mkdir(parents=True, exist_ok=True)
-    (STUDIO / "state").mkdir(parents=True, exist_ok=True)
+    source_root = (vault or VAULT).resolve()
+    output_root = (studio or STUDIO).resolve()
+    if not source_root.is_dir():
+        raise ValueError(f"vault does not exist: {source_root}")
+    if source_root == output_root or source_root in output_root.parents or output_root in source_root.parents:
+        raise ValueError("vault and output roots must be disjoint; source is read-only")
+    for rel in ("private_index", "editorial", "private_index/read_receipts.jsonl",
+                "private_index/inventory.jsonl", "private_index/inventory.jsonl.building",
+                "private_index/scan_receipts.jsonl", "private_index/scan_receipts.jsonl.building",
+                "private_index/vault.db", "private_index/vault.db.building",
+                "editorial/ai_draft_paths.txt", "editorial/scan_summary.json"):
+        path = output_root / rel
+        if path.is_symlink() or not path.resolve().is_relative_to(output_root):
+            raise ValueError("derived output must not follow symlinks: " + rel)
+    private = output_root / "private_index"
+    editorial = output_root / "editorial"
+    private.mkdir(parents=True, exist_ok=True)
+    editorial.mkdir(parents=True, exist_ok=True)
+    (private / "read_receipts.jsonl").touch(exist_ok=True)
 
-    inventory_path = PRIVATE / "inventory.jsonl"
-    receipts_path = PRIVATE / "read_receipts.jsonl"
-    db_path = PRIVATE / "vault.db"
+    inventory_path = private / "inventory.jsonl.building"
+    # read_receipts.jsonl is the human/agent close-reading ledger. A scan is not
+    # a close read and must never truncate or replace that ledger.
+    receipts_path = private / "scan_receipts.jsonl.building"
+    db_path = private / "vault.db.building"
     con = init_db(db_path)
 
     by_top = Counter()
@@ -276,8 +303,8 @@ def audit() -> dict:
     with inventory_path.open("w", encoding="utf-8") as inv, receipts_path.open(
         "w", encoding="utf-8"
     ) as rec:
-        for path in walk_files(VAULT):
-            rel = path.relative_to(VAULT).as_posix()
+        for path in walk_files(source_root):
+            rel = path.relative_to(source_root).as_posix()
             ext = path.suffix.lower()
             top = rel.split("/", 1)[0]
             try:
@@ -453,8 +480,13 @@ def audit() -> dict:
 
     con.commit()
     con.close()
+    if errors:
+        raise RuntimeError(f"scan failed for {len(errors)} file(s); previous index and reading receipts retained")
+    db_path.replace(private / "vault.db")
+    inventory_path.replace(private / "inventory.jsonl")
+    receipts_path.replace(private / "scan_receipts.jsonl")
     ai_paths.sort()
-    (EDITORIAL / "ai_draft_paths.txt").write_text("\n".join(ai_paths) + ("\n" if ai_paths else ""), encoding="utf-8")
+    (editorial / "ai_draft_paths.txt").write_text("\n".join(ai_paths) + ("\n" if ai_paths else ""), encoding="utf-8")
 
     summary = {
         "processor": PROCESSOR,
@@ -479,7 +511,7 @@ def audit() -> dict:
         "semantic_close_read": False,
         "note": "已提取 means full text entered the local FTS index. It does not mean close reading.",
     }
-    (EDITORIAL / "scan_summary.json").write_text(
+    (editorial / "scan_summary.json").write_text(
         json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     print(json.dumps({
@@ -496,4 +528,8 @@ def audit() -> dict:
 
 
 if __name__ == "__main__":
-    audit()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--vault", type=Path, default=VAULT)
+    parser.add_argument("--studio", type=Path, default=STUDIO)
+    arguments = parser.parse_args()
+    audit(arguments.vault, arguments.studio)

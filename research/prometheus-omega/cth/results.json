@@ -1,0 +1,403 @@
+{
+  "status": "EXECUTED_SYNTHETIC_MATHEMATICS_ONLY",
+  "schema": "cth4-audit-v1",
+  "seed": 20261205,
+  "sourceBaselineCommit": "f781097b5e02590ef61faa85acd7598e26f6f060",
+  "executionHead": "6d53dc200ef52f1f65db3b5d9427372d5de973a3",
+  "masterplanSHA256": "91d702207599041468cd8aa2a0306bd1955c1be34de27574103cca99fa571d28",
+  "modelSHA256": "2bdc4f7c390da38a2b45c048ab470f639c677a9ab3c275c19723dd572a49aea4",
+  "reproductionScriptSHA256": "1578cc0ac44275f5ae7883130e47a18deba8b14f167f34437047c9c62ef45b39",
+  "legacyReproduction": {
+    "resultExactMatch": false,
+    "numericalAgreement": true,
+    "differences": [
+      {
+        "path": "/berry/2/phase",
+        "current": -1.5707371847888134,
+        "historical": -1.5707371847888136,
+        "absoluteDifference": 2.220446049250313e-16,
+        "withinFloatingPointTolerance": true
+      },
+      {
+        "path": "/berry/2/error",
+        "current": 0.000059142006083146015,
+        "historical": 0.00005914200608292397,
+        "absoluteDifference": 2.220446049250313e-16,
+        "withinFloatingPointTolerance": true
+      },
+      {
+        "path": "/noise/0/observedSD",
+        "current": 0.04108116376969478,
+        "historical": 0.041081163769694784,
+        "absoluteDifference": 6.938893903907228e-18,
+        "withinFloatingPointTolerance": true
+      }
+    ],
+    "result": {
+      "seed": 20261125,
+      "berry": [
+        {
+          "N": 16,
+          "phase": -1.5555095886222352,
+          "error": 0.015286738172661352
+        },
+        {
+          "N": 64,
+          "phase": -1.569849520066028,
+          "error": 0.0009468067288684878
+        },
+        {
+          "N": 256,
+          "phase": -1.5707371847888134,
+          "error": 0.000059142006083146015
+        },
+        {
+          "N": 1024,
+          "phase": -1.5707926305499837,
+          "error": 0.000003696244912809732
+        }
+      ],
+      "erasure": [
+        {
+          "D": 0,
+          "N": 20000,
+          "k": 15896,
+          "expected": 0.8,
+          "observed": 0.7948,
+          "SE": 0.0028284271247461896
+        },
+        {
+          "D": 100,
+          "N": 20000,
+          "k": 7959,
+          "expected": 0.4,
+          "observed": 0.39795,
+          "SE": 0.0034641016151377548
+        },
+        {
+          "D": 300,
+          "N": 20000,
+          "k": 2001,
+          "expected": 0.1,
+          "observed": 0.10005,
+          "SE": 0.0021213203435596424
+        },
+        {
+          "D": 1000,
+          "N": 20000,
+          "k": 18,
+          "expected": 0.00078125,
+          "observed": 0.0009,
+          "SE": 0.00019756513463127802
+        }
+      ],
+      "noise": [
+        {
+          "rho": 0,
+          "N": 600,
+          "R": 3000,
+          "observedSD": 0.04108116376969478,
+          "theorySD": 0.0408248290463863,
+          "naive3sigmaFalsePositive": 0.0033333333333333335
+        },
+        {
+          "rho": 0.9,
+          "N": 600,
+          "R": 3000,
+          "observedSD": 0.17824606207165414,
+          "theorySD": 0.1765408356915381,
+          "naive3sigmaFalsePositive": 0.486
+        }
+      ],
+      "whiteNoise": {
+        "N": 600000,
+        "SE": 0.0000012909944487358056,
+        "z": 0.232379000772445,
+        "N5": 277777778
+      },
+      "landauer300K": 2.870978885078724e-21
+    }
+  },
+  "berryGauge": {
+    "plain": -1.570737184788816,
+    "changedGauge": -1.5707371847892022,
+    "reversed": 1.570737184788816
+  },
+  "integerCapacity": [
+    {
+      "M0": 64,
+      "D": 0,
+      "lambda": 100,
+      "eta": 0.8,
+      "slots": 64,
+      "classicalBitsPerRun": 51.2,
+      "unassistedQubitsPerRun": 38.400000000000006,
+      "trials": 10000,
+      "observedMean": 51.2407,
+      "observedNonzeroFraction": 1,
+      "differentThinningModelMean": 51.2
+    },
+    {
+      "M0": 64,
+      "D": 100,
+      "lambda": 100,
+      "eta": 0.8,
+      "slots": 32,
+      "classicalBitsPerRun": 25.6,
+      "unassistedQubitsPerRun": 19.200000000000003,
+      "trials": 10000,
+      "observedMean": 25.5804,
+      "observedNonzeroFraction": 1,
+      "differentThinningModelMean": 25.6
+    },
+    {
+      "M0": 64,
+      "D": 300,
+      "lambda": 100,
+      "eta": 0.8,
+      "slots": 8,
+      "classicalBitsPerRun": 6.4,
+      "unassistedQubitsPerRun": 4.800000000000001,
+      "trials": 10000,
+      "observedMean": 6.3913,
+      "observedNonzeroFraction": 1,
+      "differentThinningModelMean": 6.4
+    },
+    {
+      "M0": 64,
+      "D": 600,
+      "lambda": 100,
+      "eta": 0.8,
+      "slots": 1,
+      "classicalBitsPerRun": 0.8,
+      "unassistedQubitsPerRun": 0.6000000000000001,
+      "trials": 10000,
+      "observedMean": 0.7965,
+      "observedNonzeroFraction": 0.7965,
+      "differentThinningModelMean": 0.8
+    },
+    {
+      "M0": 64,
+      "D": 601,
+      "lambda": 100,
+      "eta": 0.8,
+      "slots": 0,
+      "classicalBitsPerRun": 0,
+      "unassistedQubitsPerRun": 0,
+      "trials": 10000,
+      "observedMean": 0,
+      "observedNonzeroFraction": 0,
+      "differentThinningModelMean": 0.7944739963496289
+    },
+    {
+      "M0": 64,
+      "D": 700,
+      "lambda": 100,
+      "eta": 0.8,
+      "slots": 0,
+      "classicalBitsPerRun": 0,
+      "unassistedQubitsPerRun": 0,
+      "trials": 10000,
+      "observedMean": 0,
+      "observedNonzeroFraction": 0,
+      "differentThinningModelMean": 0.4
+    }
+  ],
+  "finitePacket": {
+    "bits": 192,
+    "requiredSlots": 1536,
+    "slotsPerRun": 8,
+    "reachable": true,
+    "requiredRuns": 192,
+    "packetSuccessProbability": 0.9995086001473318
+  },
+  "directedCodecExample": {
+    "forwardBits": 817,
+    "reverseBits": 5
+  },
+  "correlatedNoise": [
+    {
+      "rho": 0,
+      "N": 600,
+      "repetitions": 4000,
+      "exactSD": 0.040824829046386304,
+      "observedSD": 0.041000618522964,
+      "naive3sigmaFalsePositive": 0.0035,
+      "knownCovariance3sigmaFalsePositive": 0.0035
+    },
+    {
+      "rho": 0.9,
+      "N": 600,
+      "repetitions": 4000,
+      "exactSD": 0.17654083569153814,
+      "observedSD": 0.17665905727481013,
+      "naive3sigmaFalsePositive": 0.488,
+      "knownCovariance3sigmaFalsePositive": 0.00325
+    }
+  ],
+  "identifiableSignal": {
+    "N": 512,
+    "sigma": 0.001,
+    "rho": 0.9,
+    "trueKappa": 0.0003,
+    "estimatedKappa": 0.00029623513401692326,
+    "standardError": 0.00002026906319883783,
+    "z": 14.615136926205277
+  },
+  "thermalReservoir": [
+    {
+      "x": 0.001,
+      "finalError": 0.4997500000208333,
+      "entropyReduction": 1.249999843633276e-7,
+      "heatOverKT": 2.499999791666929e-7,
+      "relativeEntropy": 1.2499999479942403e-7,
+      "residual": 3.941297243133463e-18
+    },
+    {
+      "x": 0.1,
+      "finalError": 0.47502081252106,
+      "entropyReduction": 0.001248439234268317,
+      "heatOverKT": 0.0024979187478940015,
+      "relativeEntropy": 0.0012494795136256398,
+      "residual": 4.466912950640278e-17
+    },
+    {
+      "x": 1,
+      "finalError": 0.2689414213699951,
+      "entropyReduction": 0.11094407167172737,
+      "heatOverKT": 0.2310585786300049,
+      "relativeEntropy": 0.12011450695827752,
+      "residual": 0
+    },
+    {
+      "x": 5,
+      "finalError": 0.0066928509242848554,
+      "entropyReduction": 0.6529675774494029,
+      "heatOverKT": 2.4665357453785757,
+      "relativeEntropy": 1.8135681679291729,
+      "residual": 0
+    },
+    {
+      "x": 20,
+      "finalError": 2.0611536181902037e-9,
+      "entropyReduction": 0.6931471372757193,
+      "heatOverKT": 9.999999958776927,
+      "relativeEntropy": 9.306852821501208,
+      "residual": 0
+    }
+  ],
+  "finiteMatterLedger": {
+    "status": "FICTIONAL_COUPLING_FINITE_HILBERT_TOY",
+    "dimension": 20,
+    "energyA": 2,
+    "energyB": 3,
+    "batteryLevels": 5,
+    "testedAngle": 0.37,
+    "unitarityMaxError": 0,
+    "energyCommutatorMax": 0,
+    "numberCommutatorMax": 0,
+    "fullTransferAngle": 1.5707963267948966,
+    "examples": [
+      {
+        "input": {
+          "a": 1,
+          "b": 0,
+          "battery": 2,
+          "particles": 1,
+          "energy": 4
+        },
+        "finalEnergy": 4,
+        "outcomes": [
+          {
+            "state": {
+              "a": 0,
+              "b": 1,
+              "battery": 1,
+              "particles": 1,
+              "energy": 4
+            },
+            "probability": 1
+          }
+        ]
+      },
+      {
+        "input": {
+          "a": 1,
+          "b": 0,
+          "battery": 0,
+          "particles": 1,
+          "energy": 2
+        },
+        "finalEnergy": 2,
+        "outcomes": [
+          {
+            "state": {
+              "a": 1,
+              "b": 0,
+              "battery": 0,
+              "particles": 1,
+              "energy": 2
+            },
+            "probability": 1
+          }
+        ]
+      },
+      {
+        "input": {
+          "a": 0,
+          "b": 1,
+          "battery": 4,
+          "particles": 1,
+          "energy": 7
+        },
+        "finalEnergy": 7,
+        "outcomes": [
+          {
+            "state": {
+              "a": 0,
+              "b": 1,
+              "battery": 4,
+              "particles": 1,
+              "energy": 7
+            },
+            "probability": 1
+          }
+        ]
+      },
+      {
+        "input": {
+          "a": 0,
+          "b": 0,
+          "battery": 2,
+          "particles": 0,
+          "energy": 2
+        },
+        "finalEnergy": 2,
+        "outcomes": [
+          {
+            "state": {
+              "a": 0,
+              "b": 0,
+              "battery": 2,
+              "particles": 0,
+              "energy": 2
+            },
+            "probability": 1
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "No momentum, gravity, material internal state, or human transport model",
+      "Finite boundary is not an ideal translation-invariant work storage device",
+      "No claim of physical cross-world feasibility or completed story-level L4"
+    ]
+  },
+  "limitations": [
+    "No real apparatus or cross-world signal",
+    "Known stationary AR1 covariance, not estimated laboratory covariance",
+    "Fixed independent erasures and fixed record epochs",
+    "Repetition packet is a deliberately simple demonstrator, not an optimal code",
+    "Delta framing and endpoint authentication overhead must be counted separately from P3 D"
+  ]
+}

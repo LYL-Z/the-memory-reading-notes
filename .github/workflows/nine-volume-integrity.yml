@@ -1,0 +1,43 @@
+name: Nine-volume current manuscript integrity
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths:
+      - "manuscript/**"
+      - "editorial/prometheus-omega/**"
+      - "editorial/volume08/MASTERPLAN.md"
+      - "editorial/volume09/2026-11-21-ch01-author-verbatim.md"
+      - "research/prometheus-omega/cth/**"
+      - "scripts/**"
+      - ".github/workflows/**"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify current canon and nondecreasing official counts
+        run: python scripts/verify_nine_volume_integrated.py --json
+      - name: Run meaningful integrity regressions
+        run: python -m unittest discover -s scripts -p 'test_*.py' -v
+      - name: Replay historical seven-volume evidence at its own commit
+        run: python scripts/replay_frozen_canon.py
+  cth:
+    name: CTH scientific regressions
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+          package-manager-cache: false
+      - name: Run CTH model regressions without rewriting recorded results
+        run: node --test research/prometheus-omega/cth/model.test.mjs
