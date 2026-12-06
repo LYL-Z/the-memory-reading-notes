@@ -195,7 +195,12 @@
   "handoff": "editorial/prometheus-omega/handoff/README.md",
   "publication": {
     "target_branch": "main",
-    "remote_evidence": "See delivery PR and resolve remote main; no self-referential HEAD is embedded in this file."
+    "pull_request": 112,
+    "pull_request_url": "https://github.com/LYL-Z/the-memory-reading-notes/pull/112",
+    "published_core_commit": "ff50e3783a5f024d502d022e9d87ab9312494254",
+    "published_core_tree": "36bc0c2b818d27ae59bb9aa2db55d9009ef6133f",
+    "remote_evidence": "Resolve this PR and remote main for subsequent CI/merge status; no self-referential HEAD is embedded."
   },
-  "historical_state": "state/archive/progress-pre-prometheus-omega-20261205.json"
+  "historical_state": "state/archive/progress-pre-prometheus-omega-20261205.json",
+  "handoff_tasks": 6
 }
